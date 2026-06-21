@@ -12,13 +12,12 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://delicate-quokka-b2297e.netlify.app"
+      "https://lucent-youtiao-d2496c.netlify.app"
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"]
+    allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
-
 app.use(express.json());
 
 app.get("/", (req, res) => {
